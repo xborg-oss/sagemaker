@@ -1,0 +1,46 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "sagemaker:CreatePipeline",
+                "sagemaker:UpdatePipeline",
+                "sagemaker:StartPipelineExecution",
+                "sagemaker:DescribePipelineExecution",
+                "sagemaker:CreateModel",
+                "sagemaker:CreateEndpointConfig",
+                "sagemaker:CreateEndpoint",
+                "sagemaker:DeletePipeline",
+                "iam:PassRole",
+                "iam:CreateRole",
+                "iam:GetRole",
+                "iam:AttachRolePolicy",
+                "lambda:CreateFunction",
+                "lambda:UpdateFunctionCode",
+                "lambda:GetFunction",
+                "lambda:DeleteFunction",
+                "lambda:PublishVersion",
+                "lambda:GetFunctionConfiguration"
+            ],
+            "Resource": [
+                "arn:aws:lambda:us-east-2:421896576505:function:sagemaker-pipelines-model-deployment-*",
+                "*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject",
+                "s3:PutObject",
+                "s3:ListBucket"
+            ],
+            "Resource": [
+                "arn:aws:s3:::huggingface-mlops-dev-ml-bucket-wwyck6qm",
+                "arn:aws:s3:::huggingface-mlops-dev-ml-bucket-wwyck6qm/*",
+                "arn:aws:s3:::sagemaker-us-east-2-421896576505",
+                "arn:aws:s3:::sagemaker-us-east-2-421896576505/*"
+            ]
+        }
+    ]
+}

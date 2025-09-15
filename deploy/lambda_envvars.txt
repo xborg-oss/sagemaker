@@ -1,0 +1,4 @@
+DOMAIN_ID d-hkyzr5ih8iko
+S3_BUCKET huggingface-mlops-dev-ml-bucket-wwyck6qm
+S3_PREFIX hugging-face-pipeline-demo
+SAGEMAKER_ROLE_ARN arn:aws:iam::421896576505:role/huggingface-mlops-dev-sagemaker-execution-role
